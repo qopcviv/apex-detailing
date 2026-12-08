@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#11100f">
+  <meta name="description" content="APEX — студия детейлинга премиальных автомобилей. Защитная плёнка, полировка, керамика и уход за салоном.">
+  <title>APEX — детейлинг премиальных автомобилей</title>
+  <link rel="preload" href="assets/pit-stop-bold.woff" as="font" type="font/woff" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">К содержанию</a>
+  <header class="header">
+    <div class="wrap header-inner">
+      <a class="brand" href="./" aria-label="APEX, главная">APEX<span></span></a>
+      <button class="menu" type="button" aria-expanded="false" aria-controls="nav">Меню</button>
+      <nav id="nav" aria-label="Основная навигация">
+        <a href="./" aria-current="page">Главная</a>
+        <a href="services.html">Услуги</a>
+        <a href="#work">Работы</a>
+        <a href="#about">О студии</a>
+      </nav>
+      <a class="button header-cta" href="#contacts" data-book>Записаться</a>
+    </div>
+  </header>
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <img class="hero-photo" src="assets/hero.jpg" alt="" width="896" height="847" fetchpriority="high">
+      <div class="wrap hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow">Детейлинг премиальных авто</p>
+          <h1 id="hero-title">Вернём блеск.<br><em>Защитим кузов.</em></h1>
+          <p class="intro">Восстановим лак, подберём защиту от сколов и приведём в порядок салон. Начнём с осмотра вашего автомобиля.</p>
+          <div class="actions">
+            <a class="button" href="#contacts" data-book>Записаться на осмотр</a>
+            <a class="button outline" href="services.html">Смотреть услуги</a>
+          </div>
+        </div>
+      </div>
+    </section>
+    <div class="hero-strip">
+      <div class="wrap strip-inner">
+        <a href="services.html#film">Защитная плёнка</a>
+        <a href="services.html#polish">Полировка кузова</a>
+        <a href="services.html#ceramic">Керамика</a>
+        <a href="services.html#interior">Химчистка салона</a>
+      </div>
+    </div>
+    <section class="wrap section" id="services" aria-labelledby="services-title">
+      <div class="section-head" data-reveal>
+        <div><p class="eyebrow">Услуги</p><h2 id="services-title">Что нужно вашему авто?</h2></div>
+        <a class="button outline" href="services.html">Весь каталог</a>
+      </div>
+      <div class="service-leads" data-reveal>
+        <a href="services.html#film"><span>Защита</span><h3>Сохранить покрытие</h3><p>Плёнка для зон риска и керамика для ухода за кузовом.</p></a>
+        <a href="services.html#polish"><span>Восстановление</span><h3>Вернуть блеск</h3><p>Коррекция потёртостей и рисок с учётом состояния лака.</p></a>
+        <a href="services.html#interior"><span>Салон</span><h3>Освежить интерьер</h3><p>Глубокая очистка кожи, ткани, пластика и швов.</p></a>
+      </div>
+    </section>
+    <section class="work-section" id="work" aria-labelledby="work-title">
+      <div class="wrap section work-layout" data-reveal>
+        <figure class="work-photo"><img src="assets/detail.jpg" alt="Отражения студийных ламп на кузове спортивного автомобиля" width="826" height="473" loading="lazy"><figcaption>Иллюстрация к портфолио-концепту</figcaption></figure>
+        <div><p class="eyebrow">Финиш кузова</p><h2 id="work-title">Результат виден в свете</h2><p class="intro">Проверяем лак под направленным светом: на тёмном кузове так лучше заметны риски, разводы и следы полировки.</p><a class="text-link" href="services.html#polish">Как проходит коррекция ЛКП</a></div>
+      </div>
+    </section>
+    <section class="wrap section" id="about" aria-labelledby="about-title">
+      <div class="section-head" data-reveal><div><p class="eyebrow">Процесс</p><h2 id="about-title">От осмотра до выдачи</h2></div></div>
+      <ol class="process" data-reveal>
+        <li><h3>Осматриваем</h3><p>Проверяем покрытие и обсуждаем, что важно именно вам.</p></li>
+        <li><h3>Согласовываем</h3><p>Подбираем обработку, обсуждаем стоимость и срок до начала работ.</p></li>
+        <li><h3>Показываем результат</h3><p>Проверяем финиш вместе с вами и объясняем, как ухаживать за покрытием.</p></li>
+      </ol>
+    </section>
+    <section class="booking-band" id="contacts">
+      <div class="wrap section band-inner" data-reveal><div><p class="eyebrow">Запись</p><h2>Начнём с осмотра</h2><p class="intro">Расскажите, что хотите восстановить или защитить.</p></div><a class="button" href="services.html#contacts" data-book>Записаться на осмотр</a></div>
+    </section>
+  </main>
+  <footer class="wrap footer"><a class="brand" href="./" aria-label="APEX, главная">APEX<span></span></a><p>Концепт студии детейлинга для портфолио</p><a href="#main">Наверх</a></footer>
+</body>
+</html>

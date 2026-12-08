@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#11100f">
+  <meta name="description" content="Услуги APEX: антигравийная плёнка, коррекция лакокрасочного покрытия, керамика и химчистка салона.">
+  <title>Услуги детейлинга — APEX</title>
+  <link rel="preload" href="assets/pit-stop-bold.woff" as="font" type="font/woff" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">К содержанию</a>
+  <header class="header">
+    <div class="wrap header-inner">
+      <a class="brand" href="./" aria-label="APEX, главная">APEX<span></span></a>
+      <button class="menu" type="button" aria-expanded="false" aria-controls="nav">Меню</button>
+      <nav id="nav" aria-label="Основная навигация">
+        <a href="./">Главная</a>
+        <a href="services.html" aria-current="page">Услуги</a>
+        <a href="./#work">Работы</a>
+        <a href="./#about">О студии</a>
+      </nav>
+      <a class="button header-cta" href="#contacts" data-book>Записаться</a>
+    </div>
+  </header>
+  <main id="main">
+    <section class="wrap catalog-intro" aria-labelledby="catalog-title">
+      <p class="eyebrow">Каталог APEX</p>
+      <h1 id="catalog-title">Услуги детейлинга</h1>
+      <p class="intro">Выберите, что хотите сделать с автомобилем. Стоимость и объём работ определяются после осмотра.</p>
+    </section>
+    <div class="wrap catalog">
+      <div class="filters" aria-label="Фильтр услуг" hidden>
+        <button type="button" data-filter="all" aria-pressed="true">Все услуги</button>
+        <button type="button" data-filter="protect" aria-pressed="false">Защита</button>
+        <button type="button" data-filter="restore" aria-pressed="false">Восстановление</button>
+        <button type="button" data-filter="interior" aria-pressed="false">Салон</button>
+      </div>
+      <p role="status" class="visually-hidden" id="filter-status"></p>
+      <div class="catalog-list">
+        <article class="catalog-card" id="film" data-category="protect">
+          <span class="service-category">Защита</span><h2>Антигравийная плёнка</h2>
+          <p>Полиуретановая плёнка защищает лак от дорожного гравия и мелких царапин. Можно оклеить переднюю часть, отдельные зоны или весь кузов.</p>
+          <details><summary>Что входит</summary><p>Подготовка поверхности, подбор зон, раскрой и монтаж плёнки, проверка кромок.</p></details>
+          <a class="button outline" href="#contacts" data-book="Антигравийная плёнка">Выбрать плёнку</a>
+        </article>
+        <article class="catalog-card" id="polish" data-category="restore">
+          <span class="service-category">Восстановление</span><h2>Полировка кузова</h2>
+          <p>Корректируем поверхностные риски и помутнения, чтобы вернуть лаку глубину и равномерный блеск.</p>
+          <details><summary>Что входит</summary><p>Мойка, удаление стойких загрязнений, осмотр при направленном свете, подбор этапов полировки и контроль финиша.</p></details>
+          <a class="button outline" href="#contacts" data-book="Полировка кузова">Выбрать полировку</a>
+        </article>
+        <article class="catalog-card" id="ceramic" data-category="protect">
+          <span class="service-category">Защита</span><h2>Керамическое покрытие</h2>
+          <p>Наносим состав, который придаёт кузову гидрофобные свойства и упрощает дальнейшую мойку.</p>
+          <details><summary>Что входит</summary><p>Очистка и обезжиривание поверхности, нанесение покрытия, рекомендации по уходу.</p></details>
+          <a class="button outline" href="#contacts" data-book="Керамическое покрытие">Выбрать керамику</a>
+        </article>
+        <article class="catalog-card" id="interior" data-category="interior">
+          <span class="service-category">Салон</span><h2>Химчистка салона</h2>
+          <p>Очищаем обивку, ковролин, кожу и пластик. Средства и способ обработки подбираем под каждый материал.</p>
+          <details><summary>Что входит</summary><p>Уборка салона, очистка сидений, ковролина, дверных карт, швов и стыков.</p></details>
+          <a class="button outline" href="#contacts" data-book="Химчистка салона">Выбрать химчистку</a>
+        </article>
+      </div>
+    </div>
+    <section class="booking-band" id="contacts">
+      <div class="wrap section band-inner"><div><p class="eyebrow">Запись</p><h2>Поможем подобрать уход</h2><p class="intro">На осмотре определим, какие зоны действительно требуют внимания.</p></div><button class="button" type="button" data-book>Записаться на осмотр</button></div>
+    </section>
+  </main>
+  <footer class="wrap footer"><a class="brand" href="./" aria-label="APEX, главная">APEX<span></span></a><p>Концепт студии детейлинга для портфолио</p><a href="#main">Наверх</a></footer>
+</body>
+</html>
